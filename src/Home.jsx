@@ -192,7 +192,7 @@ export default function Home() {
             initial="hidden"
             animate="show"
           >
-            Full-Stack Developer
+            Aspiring Full-Stack Developer
           </motion.p>
 
           <motion.p
@@ -203,7 +203,7 @@ export default function Home() {
             animate="show"
           >
             Computer Science graduate building web and mobile apps with React,
-            JavaScript, PHP, and Python.
+            JavaScript, PHP and Python.
           </motion.p>
         </div>
 
@@ -225,7 +225,7 @@ export default function Home() {
           >
             <img
               className="hero-portrait"
-              src="/carine.jpg"
+              src="dist/carine.jpg"
               alt="Carine Tang"
             />
           </motion.div>
@@ -339,13 +339,7 @@ export default function Home() {
           </div>
 
           <div className="home-about-actions">
-            <button
-              type="button"
-              className="homebtn homebtn--solid"
-              onClick={() => scrollToId("featured")}
-            >
-              Explore Featured Work
-            </button>
+            
             <a
               className="homebtn"
               href={RESUME_URL}
@@ -367,7 +361,7 @@ export default function Home() {
           <p className="desk-intro-kicker">Featured work</p>
           <h2 className="desk-intro-title">Projects worth a look</h2>
           <p className="desk-intro-lead">
-            Projects play on the pink Lego screen — use the arrows on the
+            Projects play on the pink Lego screen, use the arrows on the
             display, then click to open.
           </p>
         </div>

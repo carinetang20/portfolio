@@ -144,20 +144,7 @@ export default function Contact() {
         })}
       </div>
 
-      <motion.a
-        className="contact-cta"
-        href="https://mail.google.com/mail/?view=cm&fs=1&to=carinetang20@gmail.com"
-        target="_blank"
-        rel="noreferrer"
-        custom={7}
-        variants={fadeUp}
-        initial="hidden"
-        animate="show"
-        whileHover={{ scale: 1.03 }}
-        whileTap={{ scale: 0.98 }}
-      >
-        Send me an email
-      </motion.a>
+      
     </section>
   );
 }
