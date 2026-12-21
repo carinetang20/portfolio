@@ -225,7 +225,7 @@ export default function Home() {
           >
             <img
               className="hero-portrait"
-              src="dist/carine.jpg"
+              src={`${import.meta.env.BASE_URL}carine.jpg`}
               alt="Carine Tang"
             />
           </motion.div>
